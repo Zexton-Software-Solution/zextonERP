@@ -1,0 +1,26 @@
+{
+  "name": "erpnext",
+  "description": "Open Source ERP System powered by the Zexton Platform",
+  "repository": {
+    "type": "git",
+    "url": "git+https://support.zexton.com"
+  },
+  "homepage": "https://zexton.com",
+  "author": "Frappe Technologies Pvt. Ltd.",
+  "license": "GPL-3.0",
+  "bugs": {
+    "url": "https://support.zexton.com"
+  },
+  "scripts": {
+    "postinstall": "cd banking && yarn install && cd ../islands && yarn install",
+    "dev": "cd banking && yarn dev",
+    "build": "cd banking && yarn build && cd ../islands && yarn build",
+    "test:js": "node --test \"erpnext/tests/js/**/*.test.mjs\""
+  },
+  "devDependencies": {},
+  "dependencies": {
+    "occt-import-js": "^0.0.23",
+    "onscan.js": "^1.5.2",
+    "three": "^0.186.1"
+  }
+}
